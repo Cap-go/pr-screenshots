@@ -1,0 +1,5254 @@
+[
+ {
+  "new_path": "capgo.app/2050/native-version-usage-desktop.png",
+  "old_path": "docs/pr-screenshots/native-version-usage-desktop.png",
+  "pr": 2050,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2050",
+  "source": "main",
+  "source_commit": "161a070cb644f0074993075fa42fa0ca14685126",
+  "embedded_in_prs": [
+   2050
+  ]
+ },
+ {
+  "new_path": "capgo.app/2050/native-version-usage-mobile.png",
+  "old_path": "docs/pr-screenshots/native-version-usage-mobile.png",
+  "pr": 2050,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2050",
+  "source": "main",
+  "source_commit": "161a070cb644f0074993075fa42fa0ca14685126",
+  "embedded_in_prs": [
+   2050
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/app-detail-after.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/app-detail-after.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/app-detail-before.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/app-detail-before.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/apps-after.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/apps-after.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/apps-before.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/apps-before.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/dashboard-after.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/dashboard-after.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/dashboard-before.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/dashboard-before.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/login-after.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/login-after.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/login-before.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/login-before.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/settings-organization-after.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/settings-organization-after.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2204/ui-polish-tweaks/settings-organization-before.png",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/settings-organization-before.png",
+  "pr": 2204,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2204",
+  "source": "pr-head",
+  "source_commit": "dd6be4d82fe47f2a3c5a970bd3ad3a7f99537570",
+  "embedded_in_prs": [
+   2204
+  ]
+ },
+ {
+  "new_path": "capgo.app/2207/onboarding-organization-scroll.png",
+  "old_path": "docs/pr-screenshots/onboarding-organization-scroll.png",
+  "pr": 2207,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2207",
+  "source": "main",
+  "source_commit": "af88b6341e082056b870228c059301e28e64a16c",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/2209/native-notifications-desktop.png",
+  "old_path": "docs/pr-screenshots/native-notifications-desktop.png",
+  "pr": 2209,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2209",
+  "source": "main",
+  "source_commit": "b8f27fef31a9208005b8819bf1e0ec0b44a91cca",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/2209/native-notifications-mobile.png",
+  "old_path": "docs/pr-screenshots/native-notifications-mobile.png",
+  "pr": 2209,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2209",
+  "source": "main",
+  "source_commit": "b8f27fef31a9208005b8819bf1e0ec0b44a91cca",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/after/app-bundles.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/after/app-bundles.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/after/app-overview.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/after/app-overview.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/after/apps.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/after/apps.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/after/dashboard.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/after/dashboard.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/after/login.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/after/login.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/after/settings-organization.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/after/settings-organization.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/before/app-bundles.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/before/app-bundles.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/before/app-overview.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/before/app-overview.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/before/apps.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/before/apps.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/before/dashboard.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/before/dashboard.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/before/login.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/before/login.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2213/ui-polish-tweaks/before/settings-organization.jpg",
+  "old_path": "docs/pr-screenshots/ui-polish-tweaks/before/settings-organization.jpg",
+  "pr": 2213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2213",
+  "source": "pr-head",
+  "source_commit": "dc806b622b1f4d361f076e9eae2b42677449a6aa",
+  "embedded_in_prs": [
+   2213
+  ]
+ },
+ {
+  "new_path": "capgo.app/2408/bundle-compatibility-alert.png",
+  "old_path": "docs/pr-screenshots/bundle-compatibility-alert.png",
+  "pr": 2408,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2408",
+  "source": "main",
+  "source_commit": "211a1fb7284e72bd7df33dd9844ea4b12ebb453f",
+  "embedded_in_prs": [
+   2408
+  ]
+ },
+ {
+  "new_path": "capgo.app/2412/channel-rbac-access.png",
+  "old_path": "docs/pr-screenshots/channel-rbac-access.png",
+  "pr": 2412,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2412",
+  "source": "main",
+  "source_commit": "6f69a9f5dcc7bf715994c4d0bb341553e906b567",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/2412/channel-rbac-flow-01-access-page.png",
+  "old_path": "docs/pr-screenshots/channel-rbac-flow-01-access-page.png",
+  "pr": 2412,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2412",
+  "source": "main",
+  "source_commit": "6f69a9f5dcc7bf715994c4d0bb341553e906b567",
+  "embedded_in_prs": [
+   2412
+  ]
+ },
+ {
+  "new_path": "capgo.app/2412/channel-rbac-flow-02-assign-modal-context.png",
+  "old_path": "docs/pr-screenshots/channel-rbac-flow-02-assign-modal-context.png",
+  "pr": 2412,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2412",
+  "source": "main",
+  "source_commit": "6f69a9f5dcc7bf715994c4d0bb341553e906b567",
+  "embedded_in_prs": [
+   2412
+  ]
+ },
+ {
+  "new_path": "capgo.app/2412/channel-rbac-flow-03-channel-reader-selection.png",
+  "old_path": "docs/pr-screenshots/channel-rbac-flow-03-channel-reader-selection.png",
+  "pr": 2412,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2412",
+  "source": "main",
+  "source_commit": "6f69a9f5dcc7bf715994c4d0bb341553e906b567",
+  "embedded_in_prs": [
+   2412
+  ]
+ },
+ {
+  "new_path": "capgo.app/2412/channel-rbac-flow-04-filtered-result.png",
+  "old_path": "docs/pr-screenshots/channel-rbac-flow-04-filtered-result.png",
+  "pr": 2412,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2412",
+  "source": "main",
+  "source_commit": "6f69a9f5dcc7bf715994c4d0bb341553e906b567",
+  "embedded_in_prs": [
+   2412
+  ]
+ },
+ {
+  "new_path": "capgo.app/2413/store-release-validation-modal.webp",
+  "old_path": "docs/pr-screenshots/store-release-validation-modal.webp",
+  "pr": 2413,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2413",
+  "source": "main",
+  "source_commit": "9b7f83706d8a5dfec83ba9cfbc35f47c1c3aa36d",
+  "embedded_in_prs": [
+   2413
+  ]
+ },
+ {
+  "new_path": "capgo.app/2413/store-release-validation-prompt.webp",
+  "old_path": "docs/pr-screenshots/store-release-validation-prompt.webp",
+  "pr": 2413,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2413",
+  "source": "main",
+  "source_commit": "9b7f83706d8a5dfec83ba9cfbc35f47c1c3aa36d",
+  "embedded_in_prs": [
+   2413
+  ]
+ },
+ {
+  "new_path": "capgo.app/2505/past-due-admin-dashboard-charts.webp",
+  "old_path": "docs/pr-screenshots/past-due-admin-dashboard-charts.webp",
+  "pr": 2505,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2505",
+  "source": "main",
+  "source_commit": "66ad1e062e54f429dafeb3b7437aa3134e39e7e7",
+  "embedded_in_prs": [
+   2505
+  ]
+ },
+ {
+  "new_path": "capgo.app/2505/past-due-admin-dashboard-kpis.webp",
+  "old_path": "docs/pr-screenshots/past-due-admin-dashboard-kpis.webp",
+  "pr": 2505,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2505",
+  "source": "main",
+  "source_commit": "66ad1e062e54f429dafeb3b7437aa3134e39e7e7",
+  "embedded_in_prs": [
+   2505
+  ]
+ },
+ {
+  "new_path": "capgo.app/2511/channel-stats-mobile-margin.webp",
+  "old_path": "docs/pr-screenshots/channel-stats-mobile-margin.webp",
+  "pr": 2511,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2511",
+  "source": "main",
+  "source_commit": "81d0783200f317e3022a387c162d3402046c5fde",
+  "embedded_in_prs": [
+   2511
+  ]
+ },
+ {
+  "new_path": "capgo.app/2517/trial-extension-admin-chart.webp",
+  "old_path": "docs/pr-screenshots/trial-extension-admin-chart.webp",
+  "pr": 2517,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2517",
+  "source": "main",
+  "source_commit": "5a296e246281835c46949052e6c604ed6e68b55c",
+  "embedded_in_prs": [
+   2517
+  ]
+ },
+ {
+  "new_path": "capgo.app/2602/logs-channel-stats-fixes.webp",
+  "old_path": "docs/pr-screenshots/logs-channel-stats-fixes.webp",
+  "pr": 2602,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2602",
+  "source": "main",
+  "source_commit": "7069087d505d9375a2ab71adf975db54127f4b87",
+  "embedded_in_prs": [
+   2602
+  ]
+ },
+ {
+  "new_path": "capgo.app/2606/account-format-locale.webp",
+  "old_path": "docs/pr-screenshots/account-format-locale.webp",
+  "pr": 2606,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2606",
+  "source": "main",
+  "source_commit": "033715f464e70c54752bc22b251fdccab0072cf7",
+  "embedded_in_prs": [
+   2606
+  ]
+ },
+ {
+  "new_path": "capgo.app/2606/admin-locale-dates.webp",
+  "old_path": "docs/pr-screenshots/admin-locale-dates.webp",
+  "pr": 2606,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2606",
+  "source": "pr-head",
+  "source_commit": "5a1122b3f505225512c527cc18319fe8aa555531",
+  "embedded_in_prs": [
+   2606
+  ]
+ },
+ {
+  "new_path": "capgo.app/2608/channel-stats-tooltip-placement.webp",
+  "old_path": "docs/pr-screenshots/channel-stats-tooltip-placement.webp",
+  "pr": 2608,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2608",
+  "source": "main",
+  "source_commit": "430cd5cc6eae3264249c383c12c7104aeafb17ed",
+  "embedded_in_prs": [
+   2608
+  ]
+ },
+ {
+  "new_path": "capgo.app/2609/user-format-dashboard.webp",
+  "old_path": "docs/pr-screenshots/user-format-dashboard.webp",
+  "pr": 2609,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2609",
+  "source": "main",
+  "source_commit": "0c3c2584accbb16ca25d94886d385567ef93545a",
+  "embedded_in_prs": [
+   2609
+  ]
+ },
+ {
+  "new_path": "capgo.app/2616/native-preview-confirmation.webp",
+  "old_path": "docs/pr-screenshots/native-preview-confirmation.webp",
+  "pr": 2616,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2616",
+  "source": "main",
+  "source_commit": "fd9f2c9a94305addd59e8b1496effcf642234fc5",
+  "embedded_in_prs": [
+   2616
+  ]
+ },
+ {
+  "new_path": "capgo.app/2616/preview-confirmation-flow.webp",
+  "old_path": "docs/pr-screenshots/preview-confirmation-flow.webp",
+  "pr": 2616,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2616",
+  "source": "main",
+  "source_commit": "fd9f2c9a94305addd59e8b1496effcf642234fc5",
+  "embedded_in_prs": [
+   2616
+  ]
+ },
+ {
+  "new_path": "capgo.app/2616/preview-download-flow.webp",
+  "old_path": "docs/pr-screenshots/preview-download-flow.webp",
+  "pr": 2616,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2616",
+  "source": "main",
+  "source_commit": "fd9f2c9a94305addd59e8b1496effcf642234fc5",
+  "embedded_in_prs": [
+   2616
+  ]
+ },
+ {
+  "new_path": "capgo.app/2617/native-observe-dashboard.webp",
+  "old_path": "docs/pr-screenshots/native-observe-dashboard.webp",
+  "pr": 2617,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2617",
+  "source": "main",
+  "source_commit": "4afeaf007f9bb03ea6c505544b500eabea1201a5",
+  "embedded_in_prs": [
+   2617
+  ]
+ },
+ {
+  "new_path": "capgo.app/2636/dashboard-bandwidth-fallback.webp",
+  "old_path": "docs/pr-screenshots/dashboard-bandwidth-fallback.webp",
+  "pr": 2636,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2636",
+  "source": "main",
+  "source_commit": "8f835feea9e159933298497a549b4decd74a458b",
+  "embedded_in_prs": [
+   2636
+  ]
+ },
+ {
+  "new_path": "capgo.app/2675/admin-onboarding-activation-milestones.webp",
+  "old_path": "docs/pr-screenshots/admin-onboarding-activation-milestones.webp",
+  "pr": 2675,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2675",
+  "source": "pr-head",
+  "source_commit": "c1b2c707fb03d0560d23a687e8fc3c0b5cc783cb",
+  "embedded_in_prs": [
+   2675,
+   2690
+  ]
+ },
+ {
+  "new_path": "capgo.app/2676/admin-over-plan-credit-split-chart.webp",
+  "old_path": "docs/pr-screenshots/admin-over-plan-credit-split-chart.webp",
+  "pr": 2676,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2676",
+  "source": "pr-head",
+  "source_commit": "634705a78b0139c5c096639109f23bf3b3288a3b",
+  "embedded_in_prs": [
+   2676
+  ]
+ },
+ {
+  "new_path": "capgo.app/2676/admin-over-plan-credit-split-mobile.webp",
+  "old_path": "docs/pr-screenshots/admin-over-plan-credit-split-mobile.webp",
+  "pr": 2676,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2676",
+  "source": "pr-head",
+  "source_commit": "634705a78b0139c5c096639109f23bf3b3288a3b",
+  "embedded_in_prs": [
+   2676
+  ]
+ },
+ {
+  "new_path": "capgo.app/2676/admin-over-plan-credit-split.webp",
+  "old_path": "docs/pr-screenshots/admin-over-plan-credit-split.webp",
+  "pr": 2676,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2676",
+  "source": "pr-head",
+  "source_commit": "634705a78b0139c5c096639109f23bf3b3288a3b",
+  "embedded_in_prs": [
+   2676
+  ]
+ },
+ {
+  "new_path": "capgo.app/2681/observe-plugin-adoption.webp",
+  "old_path": "docs/pr-screenshots/observe-plugin-adoption.webp",
+  "pr": 2681,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2681",
+  "source": "main",
+  "source_commit": "b563f886f1b3a084f5f4eec934c2653001b848ec",
+  "embedded_in_prs": [
+   2681
+  ]
+ },
+ {
+  "new_path": "capgo.app/2690/admin-onboarding-activation-milestones.webp",
+  "old_path": "docs/pr-screenshots/admin-onboarding-activation-milestones.webp",
+  "pr": 2690,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2690",
+  "source": "pr-head",
+  "source_commit": "8a3ab12e1b6d63912a69837f52b03cec57b1f696",
+  "embedded_in_prs": [
+   2675,
+   2690
+  ]
+ },
+ {
+  "new_path": "capgo.app/2691/admin-above-plan-total-trend-mobile.webp",
+  "old_path": "docs/pr-screenshots/admin-above-plan-total-trend-mobile.webp",
+  "pr": 2691,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2691",
+  "source": "pr-head",
+  "source_commit": "cf4c6255f7b93469c9e12e4aa1ae1714db58de05",
+  "embedded_in_prs": [
+   2691
+  ]
+ },
+ {
+  "new_path": "capgo.app/2691/admin-above-plan-total-trend.webp",
+  "old_path": "docs/pr-screenshots/admin-above-plan-total-trend.webp",
+  "pr": 2691,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2691",
+  "source": "pr-head",
+  "source_commit": "cf4c6255f7b93469c9e12e4aa1ae1714db58de05",
+  "embedded_in_prs": [
+   2691
+  ]
+ },
+ {
+  "new_path": "capgo.app/2694/channel-period-selector-active-state.webp",
+  "old_path": "docs/pr-screenshots/channel-period-selector-active-state.webp",
+  "pr": 2694,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2694",
+  "source": "main",
+  "source_commit": "16cc563ca0bae082c3408c03a249d8e3d5b5606f",
+  "embedded_in_prs": [
+   2694
+  ]
+ },
+ {
+  "new_path": "capgo.app/2722/admin-total-above-plan.webp",
+  "old_path": "docs/pr-screenshots/admin-total-above-plan.webp",
+  "pr": 2722,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2722",
+  "source": "pr-head",
+  "source_commit": "5f15d7637b87551ab1353a40c4ba3709173ba413",
+  "embedded_in_prs": [
+   2722
+  ]
+ },
+ {
+  "new_path": "capgo.app/2822/replication-data-canary.webp",
+  "old_path": "docs/pr-screenshots/replication-data-canary.webp",
+  "pr": 2822,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2822",
+  "source": "main",
+  "source_commit": "185b2547369cfcd08c43bfbc51186d4106c6f8eb",
+  "embedded_in_prs": [
+   2822
+  ]
+ },
+ {
+  "new_path": "capgo.app/2832/onboarding-support-usernames.png",
+  "old_path": "docs/pr-screenshots/onboarding-support-usernames.png",
+  "pr": 2832,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/2832",
+  "source": "main",
+  "source_commit": "6bd6db4d09ed523522dd0c3fc2ce2372bbfd55c3",
+  "embedded_in_prs": [
+   2832
+  ]
+ },
+ {
+  "new_path": "capgo.app/3315/after-mobile.png",
+  "old_path": "docs/pr-screenshots/3315/after-mobile.png",
+  "pr": 3315,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3315",
+  "source": "main",
+  "source_commit": "e676d453b36b4d85f4524b50e4673521aad0e327",
+  "embedded_in_prs": [
+   3315
+  ]
+ },
+ {
+  "new_path": "capgo.app/3315/before-mobile.png",
+  "old_path": "docs/pr-screenshots/3315/before-mobile.png",
+  "pr": 3315,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3315",
+  "source": "main",
+  "source_commit": "e676d453b36b4d85f4524b50e4673521aad0e327",
+  "embedded_in_prs": [
+   3315
+  ]
+ },
+ {
+  "new_path": "capgo.app/3328/manage-2fa-captcha-error-ux/after-captcha-error.webp",
+  "old_path": "docs/pr-screenshots/manage-2fa-captcha-error-ux/after-captcha-error.webp",
+  "pr": 3328,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3328",
+  "source": "main",
+  "source_commit": "c45ee1e1d775da45c07a3d0819d8a29388891203",
+  "embedded_in_prs": [
+   3328
+  ]
+ },
+ {
+  "new_path": "capgo.app/3328/manage-2fa-captcha-error-ux/after-rate-limit.webp",
+  "old_path": "docs/pr-screenshots/manage-2fa-captcha-error-ux/after-rate-limit.webp",
+  "pr": 3328,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3328",
+  "source": "main",
+  "source_commit": "c45ee1e1d775da45c07a3d0819d8a29388891203",
+  "embedded_in_prs": [
+   3328
+  ]
+ },
+ {
+  "new_path": "capgo.app/3328/manage-2fa-captcha-error-ux/before-step2-send.webp",
+  "old_path": "docs/pr-screenshots/manage-2fa-captcha-error-ux/before-step2-send.webp",
+  "pr": 3328,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3328",
+  "source": "main",
+  "source_commit": "c45ee1e1d775da45c07a3d0819d8a29388891203",
+  "embedded_in_prs": [
+   3328
+  ]
+ },
+ {
+  "new_path": "capgo.app/3340/01-download-format-section.png",
+  "old_path": "docs/pr-screenshots/pr-3340/01-download-format-section.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": [
+   3340
+  ]
+ },
+ {
+  "new_path": "capgo.app/3340/01-download-format-section.webp",
+  "old_path": "docs/pr-screenshots/pr-3340/01-download-format-section.webp",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3340/02-download-format-dropdown.png",
+  "old_path": "docs/pr-screenshots/pr-3340/02-download-format-dropdown.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": [
+   3340
+  ]
+ },
+ {
+  "new_path": "capgo.app/3340/03-download-format-confirm.png",
+  "old_path": "docs/pr-screenshots/pr-3340/03-download-format-confirm.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": [
+   3340
+  ]
+ },
+ {
+  "new_path": "capgo.app/3340/04-rollout-percentage-confirm.png",
+  "old_path": "docs/pr-screenshots/pr-3340/04-rollout-percentage-confirm.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3340/04-rollout-percentage-confirm.webp",
+  "old_path": "docs/pr-screenshots/pr-3340/04-rollout-percentage-confirm.webp",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": [
+   3340
+  ]
+ },
+ {
+  "new_path": "capgo.app/3340/05-rollout-apply-controls.png",
+  "old_path": "docs/pr-screenshots/pr-3340/05-rollout-apply-controls.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3340/05-rollout-apply-controls.webp",
+  "old_path": "docs/pr-screenshots/pr-3340/05-rollout-apply-controls.webp",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": [
+   3340
+  ]
+ },
+ {
+  "new_path": "capgo.app/3340/06-rollout-action-buttons-bordered.png",
+  "old_path": "docs/pr-screenshots/pr-3340/06-rollout-action-buttons-bordered.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3340/06-rollout-action-buttons-bordered.webp",
+  "old_path": "docs/pr-screenshots/pr-3340/06-rollout-action-buttons-bordered.webp",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": [
+   3340
+  ]
+ },
+ {
+  "new_path": "capgo.app/3340/07-rollout-rollback-confirm.png",
+  "old_path": "docs/pr-screenshots/pr-3340/07-rollout-rollback-confirm.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3340/07-rollout-rollback-confirm.webp",
+  "old_path": "docs/pr-screenshots/pr-3340/07-rollout-rollback-confirm.webp",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": [
+   3340
+  ]
+ },
+ {
+  "new_path": "capgo.app/3340/08-rollout-settings-info-icon.png",
+  "old_path": "docs/pr-screenshots/pr-3340/08-rollout-settings-info-icon.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3340/08-rollout-settings-info-icon.webp",
+  "old_path": "docs/pr-screenshots/pr-3340/08-rollout-settings-info-icon.webp",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3340/08-rollout-settings-info-modal.png",
+  "old_path": "docs/pr-screenshots/pr-3340/08-rollout-settings-info-modal.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3340/08-rollout-settings-info-modal.webp",
+  "old_path": "docs/pr-screenshots/pr-3340/08-rollout-settings-info-modal.webp",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": [
+   3340
+  ]
+ },
+ {
+  "new_path": "capgo.app/3340/09-download-format-info-modal.png",
+  "old_path": "docs/pr-screenshots/pr-3340/09-download-format-info-modal.png",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3340/09-download-format-info-modal.webp",
+  "old_path": "docs/pr-screenshots/pr-3340/09-download-format-info-modal.webp",
+  "pr": 3340,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3340",
+  "source": "main",
+  "source_commit": "236e45ce070d7af5c991930f94f6aeb9b028871f",
+  "embedded_in_prs": [
+   3340
+  ]
+ },
+ {
+  "new_path": "capgo.app/3341/logs-table-action-hover-key-row.webp",
+  "old_path": "docs/pr-screenshots/logs-table-action-hover-key-row.webp",
+  "pr": 3341,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3341",
+  "source": "main",
+  "source_commit": "e38975fb1370d3b6b39ff82e49f31f1527767f78",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3341/logs-table-action-name-vs-hover-key.webp",
+  "old_path": "docs/pr-screenshots/logs-table-action-name-vs-hover-key.webp",
+  "pr": 3341,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3341",
+  "source": "main",
+  "source_commit": "e38975fb1370d3b6b39ff82e49f31f1527767f78",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3341/logs-table-original-error-row.webp",
+  "old_path": "docs/pr-screenshots/logs-table-original-error-row.webp",
+  "pr": 3341,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3341",
+  "source": "main",
+  "source_commit": "e38975fb1370d3b6b39ff82e49f31f1527767f78",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3341/logs-table-original-error.webp",
+  "old_path": "docs/pr-screenshots/logs-table-original-error.webp",
+  "pr": 3341,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3341",
+  "source": "main",
+  "source_commit": "e38975fb1370d3b6b39ff82e49f31f1527767f78",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/3410/after-click-navigates-channel.png",
+  "old_path": "docs/pr-screenshots/3410/after-click-navigates-channel.png",
+  "pr": 3410,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3410",
+  "source": "main",
+  "source_commit": "7c158d6e287185aae8b1d516ab99e07fd862961d",
+  "embedded_in_prs": [
+   3410
+  ]
+ },
+ {
+  "new_path": "capgo.app/3410/after-clickable-popover-console.png",
+  "old_path": "docs/pr-screenshots/3410/after-clickable-popover-console.png",
+  "pr": 3410,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3410",
+  "source": "main",
+  "source_commit": "7c158d6e287185aae8b1d516ab99e07fd862961d",
+  "embedded_in_prs": [
+   3410
+  ]
+ },
+ {
+  "new_path": "capgo.app/3410/after-clickable-popover-panel.png",
+  "old_path": "docs/pr-screenshots/3410/after-clickable-popover-panel.png",
+  "pr": 3410,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3410",
+  "source": "main",
+  "source_commit": "7c158d6e287185aae8b1d516ab99e07fd862961d",
+  "embedded_in_prs": [
+   3410
+  ]
+ },
+ {
+  "new_path": "capgo.app/3410/after-clickable-popover-table.png",
+  "old_path": "docs/pr-screenshots/3410/after-clickable-popover-table.png",
+  "pr": 3410,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3410",
+  "source": "main",
+  "source_commit": "7c158d6e287185aae8b1d516ab99e07fd862961d",
+  "embedded_in_prs": [
+   3410
+  ]
+ },
+ {
+  "new_path": "capgo.app/3410/before-title-only-console.png",
+  "old_path": "docs/pr-screenshots/3410/before-title-only-console.png",
+  "pr": 3410,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3410",
+  "source": "main",
+  "source_commit": "7c158d6e287185aae8b1d516ab99e07fd862961d",
+  "embedded_in_prs": [
+   3410
+  ]
+ },
+ {
+  "new_path": "capgo.app/3410/before-title-only-table.png",
+  "old_path": "docs/pr-screenshots/3410/before-title-only-table.png",
+  "pr": 3410,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3410",
+  "source": "main",
+  "source_commit": "7c158d6e287185aae8b1d516ab99e07fd862961d",
+  "embedded_in_prs": [
+   3410
+  ]
+ },
+ {
+  "new_path": "capgo.app/3618/after-mobile-home.png",
+  "old_path": "docs/pr-screenshots/pr-3618/after-mobile-home.png",
+  "pr": 3618,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3618",
+  "source": "pr-head",
+  "source_commit": "8a7ae428171451b6217b4e1540b741cafe039ae7",
+  "embedded_in_prs": [
+   3618
+  ]
+ },
+ {
+  "new_path": "capgo.app/3618/after-mobile-update-health.png",
+  "old_path": "docs/pr-screenshots/pr-3618/after-mobile-update-health.png",
+  "pr": 3618,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3618",
+  "source": "pr-head",
+  "source_commit": "8a7ae428171451b6217b4e1540b741cafe039ae7",
+  "embedded_in_prs": [
+   3618
+  ]
+ },
+ {
+  "new_path": "capgo.app/3618/before-mobile-app-overview.png",
+  "old_path": "docs/pr-screenshots/pr-3618/before-mobile-app-overview.png",
+  "pr": 3618,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3618",
+  "source": "pr-head",
+  "source_commit": "8a7ae428171451b6217b4e1540b741cafe039ae7",
+  "embedded_in_prs": [
+   3618
+  ]
+ },
+ {
+  "new_path": "capgo.app/3618/before-mobile-home.png",
+  "old_path": "docs/pr-screenshots/pr-3618/before-mobile-home.png",
+  "pr": 3618,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3618",
+  "source": "pr-head",
+  "source_commit": "8a7ae428171451b6217b4e1540b741cafe039ae7",
+  "embedded_in_prs": [
+   3618
+  ]
+ },
+ {
+  "new_path": "capgo.app/3626/past-due-banner-dark.png",
+  "old_path": "docs/pr-screenshots/pr-3626/past-due-banner-dark.png",
+  "pr": 3626,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3626",
+  "source": "main",
+  "source_commit": "fd52714c266890fb62be9a01fc37eefdafc50aa5",
+  "embedded_in_prs": [
+   3626
+  ]
+ },
+ {
+  "new_path": "capgo.app/3626/past-due-banner-light.png",
+  "old_path": "docs/pr-screenshots/pr-3626/past-due-banner-light.png",
+  "pr": 3626,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3626",
+  "source": "main",
+  "source_commit": "fd52714c266890fb62be9a01fc37eefdafc50aa5",
+  "embedded_in_prs": [
+   3626
+  ]
+ },
+ {
+  "new_path": "capgo.app/3626/past-due-banner-mobile-dark.png",
+  "old_path": "docs/pr-screenshots/pr-3626/past-due-banner-mobile-dark.png",
+  "pr": 3626,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3626",
+  "source": "main",
+  "source_commit": "fd52714c266890fb62be9a01fc37eefdafc50aa5",
+  "embedded_in_prs": [
+   3626
+  ]
+ },
+ {
+  "new_path": "capgo.app/3626/past-due-banner-mobile-light.png",
+  "old_path": "docs/pr-screenshots/pr-3626/past-due-banner-mobile-light.png",
+  "pr": 3626,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3626",
+  "source": "main",
+  "source_commit": "fd52714c266890fb62be9a01fc37eefdafc50aa5",
+  "embedded_in_prs": [
+   3626
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/billing-page-dark.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/billing-page-dark.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/billing-page-light.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/billing-page-light.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/billing-past-due-dark.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/billing-past-due-dark.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/billing-past-due-light.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/billing-past-due-light.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/cancel-plan-dark.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/cancel-plan-dark.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/cancel-plan-light.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/cancel-plan-light.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/card-form-dark.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/card-form-dark.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/card-form-light.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/card-form-light.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/pay-invoice-dark.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/pay-invoice-dark.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/pay-invoice-light.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/pay-invoice-light.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/upgrade-checkout-dark.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/upgrade-checkout-dark.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3785/in-app-billing/upgrade-checkout-light.png",
+  "old_path": "docs/pr-screenshots/in-app-billing/upgrade-checkout-light.png",
+  "pr": 3785,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3785",
+  "source": "main",
+  "source_commit": "0b4a59409704cd04e8a76518010dc3d477cdb96f",
+  "embedded_in_prs": [
+   3785
+  ]
+ },
+ {
+  "new_path": "capgo.app/3808/backup-card/backup-card-form-dark.png",
+  "old_path": "docs/pr-screenshots/backup-card/backup-card-form-dark.png",
+  "pr": 3808,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3808",
+  "source": "main",
+  "source_commit": "0654b08e0f08ce33c1fccf56ff5d78000274159d",
+  "embedded_in_prs": [
+   3808
+  ]
+ },
+ {
+  "new_path": "capgo.app/3808/backup-card/backup-card-form-light.png",
+  "old_path": "docs/pr-screenshots/backup-card/backup-card-form-light.png",
+  "pr": 3808,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3808",
+  "source": "main",
+  "source_commit": "0654b08e0f08ce33c1fccf56ff5d78000274159d",
+  "embedded_in_prs": [
+   3808
+  ]
+ },
+ {
+  "new_path": "capgo.app/3808/backup-card/backup-card-saved-dark.png",
+  "old_path": "docs/pr-screenshots/backup-card/backup-card-saved-dark.png",
+  "pr": 3808,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3808",
+  "source": "main",
+  "source_commit": "0654b08e0f08ce33c1fccf56ff5d78000274159d",
+  "embedded_in_prs": [
+   3808
+  ]
+ },
+ {
+  "new_path": "capgo.app/3808/backup-card/backup-card-saved-light.png",
+  "old_path": "docs/pr-screenshots/backup-card/backup-card-saved-light.png",
+  "pr": 3808,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3808",
+  "source": "main",
+  "source_commit": "0654b08e0f08ce33c1fccf56ff5d78000274159d",
+  "embedded_in_prs": [
+   3808
+  ]
+ },
+ {
+  "new_path": "capgo.app/3808/backup-card/recommendation-dark.png",
+  "old_path": "docs/pr-screenshots/backup-card/recommendation-dark.png",
+  "pr": 3808,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3808",
+  "source": "main",
+  "source_commit": "0654b08e0f08ce33c1fccf56ff5d78000274159d",
+  "embedded_in_prs": [
+   3808
+  ]
+ },
+ {
+  "new_path": "capgo.app/3808/backup-card/recommendation-light.png",
+  "old_path": "docs/pr-screenshots/backup-card/recommendation-light.png",
+  "pr": 3808,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/3808",
+  "source": "main",
+  "source_commit": "0654b08e0f08ce33c1fccf56ff5d78000274159d",
+  "embedded_in_prs": [
+   3808
+  ]
+ },
+ {
+  "new_path": "capgo.app/4132/deploy-report-24h-before-desktop.png",
+  "old_path": "docs/pr-screenshots/deploy-report-24h-before-desktop.png",
+  "pr": 4132,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4132",
+  "source": "main",
+  "source_commit": "b285780b45c953ada03553c5f092806efbe169e3",
+  "embedded_in_prs": [
+   4132
+  ]
+ },
+ {
+  "new_path": "capgo.app/4132/deploy-report-24h-desktop.png",
+  "old_path": "docs/pr-screenshots/deploy-report-24h-desktop.png",
+  "pr": 4132,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4132",
+  "source": "main",
+  "source_commit": "b285780b45c953ada03553c5f092806efbe169e3",
+  "embedded_in_prs": [
+   4132
+  ]
+ },
+ {
+  "new_path": "capgo.app/4132/deploy-report-24h-mobile.png",
+  "old_path": "docs/pr-screenshots/deploy-report-24h-mobile.png",
+  "pr": 4132,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4132",
+  "source": "main",
+  "source_commit": "b285780b45c953ada03553c5f092806efbe169e3",
+  "embedded_in_prs": [
+   4132
+  ]
+ },
+ {
+  "new_path": "capgo.app/4148/billing-details/applied-discount.png",
+  "old_path": "docs/pr-screenshots/billing-details/applied-discount.png",
+  "pr": 4148,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4148",
+  "source": "main",
+  "source_commit": "f29edf98bb6dd85debf7a1e8268e9c3932bd3789",
+  "embedded_in_prs": [
+   4148
+  ]
+ },
+ {
+  "new_path": "capgo.app/4148/billing-details/billing-mobile.png",
+  "old_path": "docs/pr-screenshots/billing-details/billing-mobile.png",
+  "pr": 4148,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4148",
+  "source": "main",
+  "source_commit": "f29edf98bb6dd85debf7a1e8268e9c3932bd3789",
+  "embedded_in_prs": [
+   4148
+  ]
+ },
+ {
+  "new_path": "capgo.app/4148/billing-details/billing-page-after.png",
+  "old_path": "docs/pr-screenshots/billing-details/billing-page-after.png",
+  "pr": 4148,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4148",
+  "source": "main",
+  "source_commit": "f29edf98bb6dd85debf7a1e8268e9c3932bd3789",
+  "embedded_in_prs": [
+   4148
+  ]
+ },
+ {
+  "new_path": "capgo.app/4148/billing-details/billing-page-before.png",
+  "old_path": "docs/pr-screenshots/billing-details/billing-page-before.png",
+  "pr": 4148,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4148",
+  "source": "main",
+  "source_commit": "f29edf98bb6dd85debf7a1e8268e9c3932bd3789",
+  "embedded_in_prs": [
+   4148
+  ]
+ },
+ {
+  "new_path": "capgo.app/4148/billing-details/billing-page-dark.png",
+  "old_path": "docs/pr-screenshots/billing-details/billing-page-dark.png",
+  "pr": 4148,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4148",
+  "source": "main",
+  "source_commit": "f29edf98bb6dd85debf7a1e8268e9c3932bd3789",
+  "embedded_in_prs": [
+   4148
+  ]
+ },
+ {
+  "new_path": "capgo.app/4148/billing-details/billing-page-diff.png",
+  "old_path": "docs/pr-screenshots/billing-details/billing-page-diff.png",
+  "pr": 4148,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4148",
+  "source": "main",
+  "source_commit": "f29edf98bb6dd85debf7a1e8268e9c3932bd3789",
+  "embedded_in_prs": [
+   4148
+  ]
+ },
+ {
+  "new_path": "capgo.app/4148/billing-details/billing-page.png",
+  "old_path": "docs/pr-screenshots/billing-details/billing-page.png",
+  "pr": 4148,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4148",
+  "source": "main",
+  "source_commit": "f29edf98bb6dd85debf7a1e8268e9c3932bd3789",
+  "embedded_in_prs": [
+   4148
+  ]
+ },
+ {
+  "new_path": "capgo.app/4148/billing-details/edit-details.png",
+  "old_path": "docs/pr-screenshots/billing-details/edit-details.png",
+  "pr": 4148,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4148",
+  "source": "main",
+  "source_commit": "f29edf98bb6dd85debf7a1e8268e9c3932bd3789",
+  "embedded_in_prs": [
+   4148
+  ]
+ },
+ {
+  "new_path": "capgo.app/4148/billing-details/tax-ids.png",
+  "old_path": "docs/pr-screenshots/billing-details/tax-ids.png",
+  "pr": 4148,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4148",
+  "source": "main",
+  "source_commit": "f29edf98bb6dd85debf7a1e8268e9c3932bd3789",
+  "embedded_in_prs": [
+   4148
+  ]
+ },
+ {
+  "new_path": "capgo.app/4160/billing-currency/address-editor.png",
+  "old_path": "docs/pr-screenshots/billing-currency/address-editor.png",
+  "pr": 4160,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4160",
+  "source": "main",
+  "source_commit": "3e7142363c78f3776b2d6991fcf1023c74a0ef74",
+  "embedded_in_prs": [
+   4160
+  ]
+ },
+ {
+  "new_path": "capgo.app/4160/billing-currency/billing-dark.png",
+  "old_path": "docs/pr-screenshots/billing-currency/billing-dark.png",
+  "pr": 4160,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4160",
+  "source": "main",
+  "source_commit": "3e7142363c78f3776b2d6991fcf1023c74a0ef74",
+  "embedded_in_prs": [
+   4160
+  ]
+ },
+ {
+  "new_path": "capgo.app/4160/billing-currency/change-currency.png",
+  "old_path": "docs/pr-screenshots/billing-currency/change-currency.png",
+  "pr": 4160,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4160",
+  "source": "main",
+  "source_commit": "3e7142363c78f3776b2d6991fcf1023c74a0ef74",
+  "embedded_in_prs": [
+   4160
+  ]
+ },
+ {
+  "new_path": "capgo.app/4160/billing-currency/change-subscription-currency.png",
+  "old_path": "docs/pr-screenshots/billing-currency/change-subscription-currency.png",
+  "pr": 4160,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4160",
+  "source": "main",
+  "source_commit": "3e7142363c78f3776b2d6991fcf1023c74a0ef74",
+  "embedded_in_prs": [
+   4160
+  ]
+ },
+ {
+  "new_path": "capgo.app/4160/billing-currency/checkout-limit.png",
+  "old_path": "docs/pr-screenshots/billing-currency/checkout-limit.png",
+  "pr": 4160,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4160",
+  "source": "main",
+  "source_commit": "3e7142363c78f3776b2d6991fcf1023c74a0ef74",
+  "embedded_in_prs": [
+   4160
+  ]
+ },
+ {
+  "new_path": "capgo.app/4160/billing-currency/credits-eur.png",
+  "old_path": "docs/pr-screenshots/billing-currency/credits-eur.png",
+  "pr": 4160,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4160",
+  "source": "main",
+  "source_commit": "3e7142363c78f3776b2d6991fcf1023c74a0ef74",
+  "embedded_in_prs": [
+   4160
+  ]
+ },
+ {
+  "new_path": "capgo.app/4160/billing-currency/credits-mobile.png",
+  "old_path": "docs/pr-screenshots/billing-currency/credits-mobile.png",
+  "pr": 4160,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4160",
+  "source": "main",
+  "source_commit": "3e7142363c78f3776b2d6991fcf1023c74a0ef74",
+  "embedded_in_prs": [
+   4160
+  ]
+ },
+ {
+  "new_path": "capgo.app/4160/billing-currency/currency-trial-discount.png",
+  "old_path": "docs/pr-screenshots/billing-currency/currency-trial-discount.png",
+  "pr": 4160,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4160",
+  "source": "main",
+  "source_commit": "3e7142363c78f3776b2d6991fcf1023c74a0ef74",
+  "embedded_in_prs": [
+   4160
+  ]
+ },
+ {
+  "new_path": "capgo.app/4160/billing-currency/pending-currency.png",
+  "old_path": "docs/pr-screenshots/billing-currency/pending-currency.png",
+  "pr": 4160,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4160",
+  "source": "main",
+  "source_commit": "3e7142363c78f3776b2d6991fcf1023c74a0ef74",
+  "embedded_in_prs": [
+   4160
+  ]
+ },
+ {
+  "new_path": "capgo.app/4161/owned-invoices/after.pdf",
+  "old_path": "docs/pr-screenshots/owned-invoices/after.pdf",
+  "pr": 4161,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4161",
+  "source": "main",
+  "source_commit": "d77858126c809718b091255dbf037b15eb39ea77",
+  "embedded_in_prs": [
+   4161
+  ]
+ },
+ {
+  "new_path": "capgo.app/4161/owned-invoices/after.png",
+  "old_path": "docs/pr-screenshots/owned-invoices/after.png",
+  "pr": 4161,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4161",
+  "source": "main",
+  "source_commit": "d77858126c809718b091255dbf037b15eb39ea77",
+  "embedded_in_prs": [
+   4161
+  ]
+ },
+ {
+  "new_path": "capgo.app/4161/owned-invoices/before.pdf",
+  "old_path": "docs/pr-screenshots/owned-invoices/before.pdf",
+  "pr": 4161,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4161",
+  "source": "main",
+  "source_commit": "d77858126c809718b091255dbf037b15eb39ea77",
+  "embedded_in_prs": [
+   4161
+  ]
+ },
+ {
+  "new_path": "capgo.app/4161/owned-invoices/before.png",
+  "old_path": "docs/pr-screenshots/owned-invoices/before.png",
+  "pr": 4161,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4161",
+  "source": "main",
+  "source_commit": "d77858126c809718b091255dbf037b15eb39ea77",
+  "embedded_in_prs": [
+   4161
+  ]
+ },
+ {
+  "new_path": "capgo.app/4166/china-banner-dark-390.png",
+  "old_path": "docs/pr-screenshots/4166/china-banner-dark-390.png",
+  "pr": 4166,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4166",
+  "source": "pr-head",
+  "source_commit": "75220d4eb561de7f86bcd231f2c388136180f1c8",
+  "embedded_in_prs": [
+   4166
+  ]
+ },
+ {
+  "new_path": "capgo.app/4166/china-banner-desktop.png",
+  "old_path": "docs/pr-screenshots/4166/china-banner-desktop.png",
+  "pr": 4166,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4166",
+  "source": "pr-head",
+  "source_commit": "75220d4eb561de7f86bcd231f2c388136180f1c8",
+  "embedded_in_prs": [
+   4166
+  ]
+ },
+ {
+  "new_path": "capgo.app/4166/china-banner-light-390.png",
+  "old_path": "docs/pr-screenshots/4166/china-banner-light-390.png",
+  "pr": 4166,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4166",
+  "source": "pr-head",
+  "source_commit": "75220d4eb561de7f86bcd231f2c388136180f1c8",
+  "embedded_in_prs": [
+   4166
+  ]
+ },
+ {
+  "new_path": "capgo.app/4171/app-usage-storage-after.png",
+  "old_path": "docs/pr-screenshots/4171/app-usage-storage-after.png",
+  "pr": 4171,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4171",
+  "source": "main",
+  "source_commit": "ef92cecfdcc4a0bcb3bb972e90e107482a36c59c",
+  "embedded_in_prs": [
+   4171
+  ]
+ },
+ {
+  "new_path": "capgo.app/4171/app-usage-storage-before.png",
+  "old_path": "docs/pr-screenshots/4171/app-usage-storage-before.png",
+  "pr": 4171,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4171",
+  "source": "main",
+  "source_commit": "ef92cecfdcc4a0bcb3bb972e90e107482a36c59c",
+  "embedded_in_prs": [
+   4171
+  ]
+ },
+ {
+  "new_path": "capgo.app/4171/dashboard-storage-after.png",
+  "old_path": "docs/pr-screenshots/4171/dashboard-storage-after.png",
+  "pr": 4171,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4171",
+  "source": "main",
+  "source_commit": "ef92cecfdcc4a0bcb3bb972e90e107482a36c59c",
+  "embedded_in_prs": [
+   4171
+  ]
+ },
+ {
+  "new_path": "capgo.app/4171/dashboard-storage-before.png",
+  "old_path": "docs/pr-screenshots/4171/dashboard-storage-before.png",
+  "pr": 4171,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4171",
+  "source": "main",
+  "source_commit": "ef92cecfdcc4a0bcb3bb972e90e107482a36c59c",
+  "embedded_in_prs": [
+   4171
+  ]
+ },
+ {
+  "new_path": "capgo.app/4213/cancel-founder-after.png",
+  "old_path": "docs/pr-screenshots/4213/cancel-founder-after.png",
+  "pr": 4213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4213",
+  "source": "main",
+  "source_commit": "393b34d64c629ecb75fe54d8435716a6fe072555",
+  "embedded_in_prs": [
+   4213
+  ]
+ },
+ {
+  "new_path": "capgo.app/4213/cancel-founder-before.png",
+  "old_path": "docs/pr-screenshots/4213/cancel-founder-before.png",
+  "pr": 4213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4213",
+  "source": "main",
+  "source_commit": "393b34d64c629ecb75fe54d8435716a6fe072555",
+  "embedded_in_prs": [
+   4213
+  ]
+ },
+ {
+  "new_path": "capgo.app/4213/cancel-unused-after.png",
+  "old_path": "docs/pr-screenshots/4213/cancel-unused-after.png",
+  "pr": 4213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4213",
+  "source": "main",
+  "source_commit": "393b34d64c629ecb75fe54d8435716a6fe072555",
+  "embedded_in_prs": [
+   4213
+  ]
+ },
+ {
+  "new_path": "capgo.app/4213/cancel-unused-before.png",
+  "old_path": "docs/pr-screenshots/4213/cancel-unused-before.png",
+  "pr": 4213,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4213",
+  "source": "main",
+  "source_commit": "393b34d64c629ecb75fe54d8435716a6fe072555",
+  "embedded_in_prs": [
+   4213
+  ]
+ },
+ {
+  "new_path": "capgo.app/4221/after.png",
+  "old_path": "docs/pr-screenshots/4221/after.png",
+  "pr": 4221,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4221",
+  "source": "main",
+  "source_commit": "00e71cee9ffe63e79b0bf4c01e474e214924a82d",
+  "embedded_in_prs": [
+   4221
+  ]
+ },
+ {
+  "new_path": "capgo.app/4221/before.png",
+  "old_path": "docs/pr-screenshots/4221/before.png",
+  "pr": 4221,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4221",
+  "source": "main",
+  "source_commit": "00e71cee9ffe63e79b0bf4c01e474e214924a82d",
+  "embedded_in_prs": [
+   4221
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/2053/rollout-disabled-desktop-v3.png",
+  "old_path": "docs/pr-screenshots/2053/rollout-disabled-desktop-v3.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/2053/rollout-disabled-desktop-v4.png",
+  "old_path": "docs/pr-screenshots/2053/rollout-disabled-desktop-v4.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/2053/rollout-disabled-desktop-v5.png",
+  "old_path": "docs/pr-screenshots/2053/rollout-disabled-desktop-v5.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/2053/rollout-disabled-mobile-v3.png",
+  "old_path": "docs/pr-screenshots/2053/rollout-disabled-mobile-v3.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/2053/rollout-disabled-mobile-v4.png",
+  "old_path": "docs/pr-screenshots/2053/rollout-disabled-mobile-v4.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/2053/rollout-disabled-mobile-v5.png",
+  "old_path": "docs/pr-screenshots/2053/rollout-disabled-mobile-v5.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/2053/rollout-enabled-desktop-v3.png",
+  "old_path": "docs/pr-screenshots/2053/rollout-enabled-desktop-v3.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/2900/plan-button-loader-dark.png",
+  "old_path": "docs/pr-screenshots/2900/plan-button-loader-dark.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2900
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/2900/plans-page-loader-dark.png",
+  "old_path": "docs/pr-screenshots/2900/plans-page-loader-dark.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2900
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding-new-org/1-new-org-setup-choice.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding-new-org/1-new-org-setup-choice.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding-new-org/2-new-org-name-taken-empty.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding-new-org/2-new-org-name-taken-empty.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding-new-org/3-new-org-goal-and-plan.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding-new-org/3-new-org-goal-and-plan.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding-new-org/4-new-org-prompt-page.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding-new-org/4-new-org-prompt-page.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/1-setup-choice.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/1-setup-choice.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/10-getting-started-ai-list-open.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/10-getting-started-ai-list-open.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/11-getting-started-manual-next-step.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/11-getting-started-manual-next-step.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/2-goal-and-plan.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/2-goal-and-plan.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/3-agent-prompt.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/3-agent-prompt.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/3b-agent-tasks.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/3b-agent-tasks.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/3c-prompt-help-me-decide.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/3c-prompt-help-me-decide.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/4-app-detected.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/4-app-detected.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/6-manual-path-unchanged.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/6-manual-path-unchanged.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/7-mobile-prompt.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/7-mobile-prompt.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/8a-live-waiting.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/8a-live-waiting.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/8b-live-logged-in.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/8b-live-logged-in.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/8c-live-mcp-connected.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/8c-live-mcp-connected.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/9-live-getting-started.png",
+  "old_path": "docs/pr-screenshots/ai-onboarding/9-live-getting-started.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/ai-onboarding/ai-onboarding-demo.mp4",
+  "old_path": "docs/pr-screenshots/ai-onboarding/ai-onboarding-demo.mp4",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/apikey-edit-rights.png",
+  "old_path": "docs/pr-screenshots/apikey-edit-rights.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/apikey-org-create-permission.png",
+  "old_path": "docs/pr-screenshots/apikey-org-create-permission.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/apikeys-secure-col/after.png",
+  "old_path": "docs/pr-screenshots/apikeys-secure-col/after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/apikeys-secure-col/before.png",
+  "old_path": "docs/pr-screenshots/apikeys-secure-col/before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-dashboard-subtabs/after-active-bundle.webp",
+  "old_path": "docs/pr-screenshots/app-dashboard-subtabs/after-active-bundle.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-dashboard-subtabs/after-installs.webp",
+  "old_path": "docs/pr-screenshots/app-dashboard-subtabs/after-installs.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-dashboard-subtabs/after-native.webp",
+  "old_path": "docs/pr-screenshots/app-dashboard-subtabs/after-native.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-dashboard-subtabs/after-usage.webp",
+  "old_path": "docs/pr-screenshots/app-dashboard-subtabs/after-usage.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-dashboard-subtabs/before-overview.webp",
+  "old_path": "docs/pr-screenshots/app-dashboard-subtabs/before-overview.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-first-onboarding/01-intent-step.png",
+  "old_path": "docs/pr-screenshots/app-first-onboarding/01-intent-step.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-first-onboarding/02-app-details-filled.png",
+  "old_path": "docs/pr-screenshots/app-first-onboarding/02-app-details-filled.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-first-onboarding/03-organization-step.png",
+  "old_path": "docs/pr-screenshots/app-first-onboarding/03-organization-step.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-first-onboarding/04-setup-command.png",
+  "old_path": "docs/pr-screenshots/app-first-onboarding/04-setup-command.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-first-onboarding/README.md",
+  "old_path": "docs/pr-screenshots/app-first-onboarding/README.md",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-first-onboarding/app-first-onboarding.webp",
+  "old_path": "docs/pr-screenshots/app-first-onboarding/app-first-onboarding.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-new-terminal-collapsed.png",
+  "old_path": "docs/pr-screenshots/app-new-terminal-collapsed.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-new-terminal-expanded.png",
+  "old_path": "docs/pr-screenshots/app-new-terminal-expanded.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-onboarding-dashboard.webp",
+  "old_path": "docs/pr-screenshots/app-onboarding-dashboard.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-preview-api-key.webp",
+  "old_path": "docs/pr-screenshots/app-preview-api-key.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-store-preview-qr.webp",
+  "old_path": "docs/pr-screenshots/app-store-preview-qr.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/app-tab-revamp/observe-logs.webp",
+  "old_path": "docs/pr-screenshots/app-tab-revamp/observe-logs.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2803
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/app-tab-revamp/observe-native.webp",
+  "old_path": "docs/pr-screenshots/app-tab-revamp/observe-native.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2803
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/app-tab-revamp/observe-updater.webp",
+  "old_path": "docs/pr-screenshots/app-tab-revamp/observe-updater.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2803
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/app-tab-revamp/settings-access.webp",
+  "old_path": "docs/pr-screenshots/app-tab-revamp/settings-access.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2803
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/app-tab-revamp/settings.webp",
+  "old_path": "docs/pr-screenshots/app-tab-revamp/settings.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2803
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-chatgpt-1-continue.webp",
+  "old_path": "docs/pr-screenshots/assistant-chatgpt-1-continue.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-chatgpt-2-popup.webp",
+  "old_path": "docs/pr-screenshots/assistant-chatgpt-2-popup.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-chatgpt-3-paste.webp",
+  "old_path": "docs/pr-screenshots/assistant-chatgpt-3-paste.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-chatgpt-4-welcome.webp",
+  "old_path": "docs/pr-screenshots/assistant-chatgpt-4-welcome.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-chatgpt-5-links.webp",
+  "old_path": "docs/pr-screenshots/assistant-chatgpt-5-links.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-chatgpt-6-question.webp",
+  "old_path": "docs/pr-screenshots/assistant-chatgpt-6-question.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-chatgpt-7-confirm.webp",
+  "old_path": "docs/pr-screenshots/assistant-chatgpt-7-confirm.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-connect/dark.png",
+  "old_path": "docs/pr-screenshots/assistant-connect/dark.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-connect/desktop.png",
+  "old_path": "docs/pr-screenshots/assistant-connect/desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-connect/mobile-steps.png",
+  "old_path": "docs/pr-screenshots/assistant-connect/mobile-steps.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/assistant-connect/mobile.png",
+  "old_path": "docs/pr-screenshots/assistant-connect/mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/bento-lifecycle/110589-desktop.png",
+  "old_path": "docs/pr-screenshots/bento-lifecycle/110589-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   4154
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/bento-lifecycle/110589-mobile.png",
+  "old_path": "docs/pr-screenshots/bento-lifecycle/110589-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   4154
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/bento-lifecycle/43121-desktop.png",
+  "old_path": "docs/pr-screenshots/bento-lifecycle/43121-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   4154
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/bento-lifecycle/43121-mobile.png",
+  "old_path": "docs/pr-screenshots/bento-lifecycle/43121-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   4154
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/bento-lifecycle/85770-desktop.png",
+  "old_path": "docs/pr-screenshots/bento-lifecycle/85770-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   4154
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/bento-lifecycle/85770-mobile.png",
+  "old_path": "docs/pr-screenshots/bento-lifecycle/85770-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   4154
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/billing-email-improvements.png",
+  "old_path": "docs/pr-screenshots/billing-email-improvements.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/billing-region-us-default.webp",
+  "old_path": "docs/pr-screenshots/billing-region-us-default.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3623
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/billing-region-us-switched.webp",
+  "old_path": "docs/pr-screenshots/billing-region-us-switched.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3623
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/billing-trial-plan-start-now-button.webp",
+  "old_path": "docs/pr-screenshots/billing-trial-plan-start-now-button.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/billing-trial-plan-start-now-dialog.webp",
+  "old_path": "docs/pr-screenshots/billing-trial-plan-start-now-dialog.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-ai-choice-order/1-build-ai-first.png",
+  "old_path": "docs/pr-screenshots/builder-ai-choice-order/1-build-ai-first.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-ai-choice-order/2-build-manual-first.png",
+  "old_path": "docs/pr-screenshots/builder-ai-choice-order/2-build-manual-first.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-ai-choice-order/3-add-app-manual-first.png",
+  "old_path": "docs/pr-screenshots/builder-ai-choice-order/3-add-app-manual-first.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-ai-choice-order/4-channel-manual-first.png",
+  "old_path": "docs/pr-screenshots/builder-ai-choice-order/4-channel-manual-first.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-ai-choice-order/5-channel-ai-first.png",
+  "old_path": "docs/pr-screenshots/builder-ai-choice-order/5-channel-ai-first.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-ai-choice-order/6-bundle-ai-first.png",
+  "old_path": "docs/pr-screenshots/builder-ai-choice-order/6-bundle-ai-first.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-before.png",
+  "old_path": "docs/pr-screenshots/builder-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3778
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/builder-first-build-after.png",
+  "old_path": "docs/pr-screenshots/builder-first-build-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-first-build-before.png",
+  "old_path": "docs/pr-screenshots/builder-first-build-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-inline-checklist-after.png",
+  "old_path": "docs/pr-screenshots/builder-inline-checklist-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-inline-checklist-before.png",
+  "old_path": "docs/pr-screenshots/builder-inline-checklist-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/builder-introduction.png",
+  "old_path": "docs/pr-screenshots/builder-introduction.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3778
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/builds-command-setup.png",
+  "old_path": "docs/pr-screenshots/builds-command-setup.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/01-changelog-console.webp",
+  "old_path": "docs/pr-screenshots/changelog/01-changelog-console.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/02-changelog-search.webp",
+  "old_path": "docs/pr-screenshots/changelog/02-changelog-search.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/03-changelog-filter-security.webp",
+  "old_path": "docs/pr-screenshots/changelog/03-changelog-filter-security.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/04-changelog-updater-since.webp",
+  "old_path": "docs/pr-screenshots/changelog/04-changelog-updater-since.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/05-changelog-cli-since.webp",
+  "old_path": "docs/pr-screenshots/changelog/05-changelog-cli-since.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/06-changelog-plugins.webp",
+  "old_path": "docs/pr-screenshots/changelog/06-changelog-plugins.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/07-changelog-your-version-divider.webp",
+  "old_path": "docs/pr-screenshots/changelog/07-changelog-your-version-divider.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/08-bundle-cli-badge.webp",
+  "old_path": "docs/pr-screenshots/changelog/08-bundle-cli-badge.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/09-bundle-dependencies-badges.webp",
+  "old_path": "docs/pr-screenshots/changelog/09-bundle-dependencies-badges.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/10-observe-updater-badge.webp",
+  "old_path": "docs/pr-screenshots/changelog/10-observe-updater-badge.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/11-console-update-modal.webp",
+  "old_path": "docs/pr-screenshots/changelog/11-console-update-modal.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/12-console-updated-toast.webp",
+  "old_path": "docs/pr-screenshots/changelog/12-console-updated-toast.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/13-changelog-dark.webp",
+  "old_path": "docs/pr-screenshots/changelog/13-changelog-dark.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/changelog/14-changelog-mobile.webp",
+  "old_path": "docs/pr-screenshots/changelog/14-changelog-mobile.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-bundle-actions-active.webp",
+  "old_path": "docs/pr-screenshots/channel-bundle-actions-active.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-bundle-actions-pause-confirm.webp",
+  "old_path": "docs/pr-screenshots/channel-bundle-actions-pause-confirm.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-bundle-actions-paused.webp",
+  "old_path": "docs/pr-screenshots/channel-bundle-actions-paused.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-bundle-actions-resume-confirm.webp",
+  "old_path": "docs/pr-screenshots/channel-bundle-actions-resume-confirm.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-bundle-actions-revert-confirm.webp",
+  "old_path": "docs/pr-screenshots/channel-bundle-actions-revert-confirm.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-bundle-actions-reverted.webp",
+  "old_path": "docs/pr-screenshots/channel-bundle-actions-reverted.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-bundle-actions-v3-mobile-row.webp",
+  "old_path": "docs/pr-screenshots/channel-bundle-actions-v3-mobile-row.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-bundle-actions-v3-promote-dialog.webp",
+  "old_path": "docs/pr-screenshots/channel-bundle-actions-v3-promote-dialog.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-bundle-actions-v3-promote-row.webp",
+  "old_path": "docs/pr-screenshots/channel-bundle-actions-v3-promote-row.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-promote-1-channel.webp",
+  "old_path": "docs/pr-screenshots/channel-promote-1-channel.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3562
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/channel-promote-2-dialog.webp",
+  "old_path": "docs/pr-screenshots/channel-promote-2-dialog.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3562
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/channel-promote-3-result.webp",
+  "old_path": "docs/pr-screenshots/channel-promote-3-result.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3562
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/channel-update-notification.webp",
+  "old_path": "docs/pr-screenshots/channel-update-notification.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channel-update-package.webp",
+  "old_path": "docs/pr-screenshots/channel-update-package.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3055
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/channels-empty-introduction.png",
+  "old_path": "docs/pr-screenshots/channels-empty-introduction.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/channels-marker-alignment.png",
+  "old_path": "docs/pr-screenshots/channels-marker-alignment.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/chart-legend-scroll.webp",
+  "old_path": "docs/pr-screenshots/chart-legend-scroll.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-ai/builder-ai-desktop.png",
+  "old_path": "docs/pr-screenshots/cicd-ai/builder-ai-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-ai/live-update-ai-copied.png",
+  "old_path": "docs/pr-screenshots/cicd-ai/live-update-ai-copied.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-ai/live-update-ai-desktop.png",
+  "old_path": "docs/pr-screenshots/cicd-ai/live-update-ai-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-ai/live-update-ai-mobile.png",
+  "old_path": "docs/pr-screenshots/cicd-ai/live-update-ai-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-ai/manual-guide.png",
+  "old_path": "docs/pr-screenshots/cicd-ai/manual-guide.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/01-questions.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/01-questions.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/02-github-main.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/02-github-main.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/03-gitlab-pull-requests.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/03-gitlab-pull-requests.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/04-builder-azure-preprod.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/04-builder-azure-preprod.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/05-mobile.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/05-mobile.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/06-dark.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/06-dark.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/07-checklist.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/07-checklist.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/08-builder-checklist.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/08-builder-checklist.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/09-sidebar-waiting-for-ci.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/09-sidebar-waiting-for-ci.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/10-connected.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/10-connected.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/11-connected-step.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/11-connected-step.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/12-builder-gitlab-preview.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/12-builder-gitlab-preview.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/13-separate-tester-channel.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/13-separate-tester-channel.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/14-encrypted-github-preview.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/14-encrypted-github-preview.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/15-encrypted-gitlab-preview.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/15-encrypted-gitlab-preview.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/16-required-production-target.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/16-required-production-target.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/17-existing-private-target.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/17-existing-private-target.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-onboarding-guide/18-production-encryption-choice.webp",
+  "old_path": "docs/pr-screenshots/cicd-onboarding-guide/18-production-encryption-choice.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-reminder/app-guide-skip.png",
+  "old_path": "docs/pr-screenshots/cicd-reminder/app-guide-skip.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-reminder/app-settings-mobile.png",
+  "old_path": "docs/pr-screenshots/cicd-reminder/app-settings-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-reminder/app-settings-restore.png",
+  "old_path": "docs/pr-screenshots/cicd-reminder/app-settings-restore.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cicd-reminder/app-sidebar.png",
+  "old_path": "docs/pr-screenshots/cicd-reminder/app-sidebar.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cli-init-encryption-skip.webp",
+  "old_path": "docs/pr-screenshots/cli-init-encryption-skip.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/cli-init-manual-option.webp",
+  "old_path": "docs/pr-screenshots/cli-init-manual-option.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/apps-desktop.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/apps-desktop.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/bundle-detail-desktop.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/bundle-detail-desktop.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/cards-dashboard.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/cards-dashboard.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/cards-usage.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/cards-usage.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/channel-detail-desktop.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/channel-detail-desktop.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/channels-table-desktop.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/channels-table-desktop.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/login-desktop.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/login-desktop.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/members-desktop.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/members-desktop.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/mobile-collapsed-intro.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/mobile-collapsed-intro.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/sidebar-mobile.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/sidebar-mobile.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/table-desktop.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/table-desktop.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-clarity/table-mobile.jpg",
+  "old_path": "docs/pr-screenshots/console-clarity/table-mobile.jpg",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/account-settings.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/account-settings.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/app-overview.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/app-overview.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/app-settings.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/app-settings.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/apps.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/apps.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/dashboard.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/dashboard.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/email-verification-code.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/email-verification-code.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/email-verification-send.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/email-verification-send.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/login.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/login.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/org-settings.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/org-settings.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/organization-credits.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/organization-credits.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/register-mobile.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/register-mobile.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/console-load-speed/register.webp",
+  "old_path": "docs/pr-screenshots/console-load-speed/register.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/credits-auto-top-up-monthly-limit-reached.webp",
+  "old_path": "docs/pr-screenshots/credits-auto-top-up-monthly-limit-reached.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/credits-auto-top-up-monthly-limit.webp",
+  "old_path": "docs/pr-screenshots/credits-auto-top-up-monthly-limit.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/credits-auto-top-up.webp",
+  "old_path": "docs/pr-screenshots/credits-auto-top-up.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3192
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/credits-ui.png",
+  "old_path": "docs/pr-screenshots/credits-ui.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-chart-legends-scroll.webp",
+  "old_path": "docs/pr-screenshots/dashboard-chart-legends-scroll.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-notifications.webp",
+  "old_path": "docs/pr-screenshots/dashboard-notifications.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-period-selector-outside/after-active-bundle.webp",
+  "old_path": "docs/pr-screenshots/dashboard-period-selector-outside/after-active-bundle.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-period-selector-outside/after-native.webp",
+  "old_path": "docs/pr-screenshots/dashboard-period-selector-outside/after-native.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-period-selector-outside/before-active-bundle.webp",
+  "old_path": "docs/pr-screenshots/dashboard-period-selector-outside/before-active-bundle.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-period-selector-outside/before-native.webp",
+  "old_path": "docs/pr-screenshots/dashboard-period-selector-outside/before-native.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-tabs-notif-stats.webp",
+  "old_path": "docs/pr-screenshots/dashboard-tabs-notif-stats.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-usage-controls.webp",
+  "old_path": "docs/pr-screenshots/dashboard-usage-controls.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-version-charts/after-active-bundle.webp",
+  "old_path": "docs/pr-screenshots/dashboard-version-charts/after-active-bundle.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-version-charts/after-installs.webp",
+  "old_path": "docs/pr-screenshots/dashboard-version-charts/after-installs.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-version-charts/after-native.webp",
+  "old_path": "docs/pr-screenshots/dashboard-version-charts/after-native.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/dashboard-version-charts/before-native.webp",
+  "old_path": "docs/pr-screenshots/dashboard-version-charts/before-native.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/date-range-picker-dark-1h.webp",
+  "old_path": "docs/pr-screenshots/date-range-picker-dark-1h.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/date-range-picker-dark-open.webp",
+  "old_path": "docs/pr-screenshots/date-range-picker-dark-open.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/date-range-picker-light-open.webp",
+  "old_path": "docs/pr-screenshots/date-range-picker-light-open.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-country-code.webp",
+  "old_path": "docs/pr-screenshots/device-country-code.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-data-collection-dashboard-native.webp",
+  "old_path": "docs/pr-screenshots/device-data-collection-dashboard-native.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-data-collection-devices-filters.webp",
+  "old_path": "docs/pr-screenshots/device-data-collection-devices-filters.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-data-collection-settings-after.webp",
+  "old_path": "docs/pr-screenshots/device-data-collection-settings-after.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-data-collection-settings-before.webp",
+  "old_path": "docs/pr-screenshots/device-data-collection-settings-before.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-data-collection-settings-expanded.webp",
+  "old_path": "docs/pr-screenshots/device-data-collection-settings-expanded.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-data-collection-settings.webp",
+  "old_path": "docs/pr-screenshots/device-data-collection-settings.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-filters-modal-full.webp",
+  "old_path": "docs/pr-screenshots/device-filters-modal-full.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-filters-modal.webp",
+  "old_path": "docs/pr-screenshots/device-filters-modal.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-info-emulator-prod.webp",
+  "old_path": "docs/pr-screenshots/device-info-emulator-prod.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2773
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/device-os-bundle-range-filters.webp",
+  "old_path": "docs/pr-screenshots/device-os-bundle-range-filters.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/device-toolbar-date-picker-oneline.webp",
+  "old_path": "docs/pr-screenshots/device-toolbar-date-picker-oneline.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/email-preferences/email-preferences-32hex-email-param.webp",
+  "old_path": "docs/pr-screenshots/email-preferences/email-preferences-32hex-email-param.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/email-preferences/email-preferences-32hex-uuid-param.webp",
+  "old_path": "docs/pr-screenshots/email-preferences/email-preferences-32hex-uuid-param.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/email-preferences/email-preferences-load-error.webp",
+  "old_path": "docs/pr-screenshots/email-preferences/email-preferences-load-error.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/email-preferences/email-preferences-save-error.webp",
+  "old_path": "docs/pr-screenshots/email-preferences/email-preferences-save-error.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/email-preferences/email-preferences-save-success.webp",
+  "old_path": "docs/pr-screenshots/email-preferences/email-preferences-save-success.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/email-verification/before.png",
+  "old_path": "docs/pr-screenshots/email-verification/before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3378
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/email-verification/code-mobile.png",
+  "old_path": "docs/pr-screenshots/email-verification/code-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3378
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/email-verification/code.png",
+  "old_path": "docs/pr-screenshots/email-verification/code.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3378
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/email-verification/send.png",
+  "old_path": "docs/pr-screenshots/email-verification/send.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3378
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/enterprise-mau-slider-enterprise-card-10m.webp",
+  "old_path": "docs/pr-screenshots/enterprise-mau-slider-enterprise-card-10m.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/enterprise-mau-slider-enterprise-card-1m.webp",
+  "old_path": "docs/pr-screenshots/enterprise-mau-slider-enterprise-card-1m.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/enterprise-mau-slider-plans-3m.webp",
+  "old_path": "docs/pr-screenshots/enterprise-mau-slider-plans-3m.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/enterprise-mau-slider-plans-current-enterprise-3m.webp",
+  "old_path": "docs/pr-screenshots/enterprise-mau-slider-plans-current-enterprise-3m.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/env-favicon-colors.webp",
+  "old_path": "docs/pr-screenshots/env-favicon-colors.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/account-disabled.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/account-disabled.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/confirm-signup.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/confirm-signup.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/dashboard-mobile.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/dashboard-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/dashboard.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/dashboard.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/delete-account-authenticated.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/delete-account-authenticated.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/delete-account.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/delete-account.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/forgot-password.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/forgot-password.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/invitation.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/invitation.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/login-mobile.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/login-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/login.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/login.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/onboarding-set-password-authenticated.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/onboarding-set-password-authenticated.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/onboarding-set-password.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/onboarding-set-password.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/register-mobile.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/register-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/register.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/register.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/resend-email-otp-authenticated.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/resend-email-otp-authenticated.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/resend-email-verified-flow.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/resend-email-verified-flow.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/resend-email.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/resend-email.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/scan.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/scan.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/frontend-refresh/pages/sso-callback.png",
+  "old_path": "docs/pr-screenshots/frontend-refresh/pages/sso-callback.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/getting-started-checklist-fit/after.png",
+  "old_path": "docs/pr-screenshots/getting-started-checklist-fit/after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3988
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/getting-started-checklist-fit/before.png",
+  "old_path": "docs/pr-screenshots/getting-started-checklist-fit/before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3988
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/getting-started-dashboard.webp",
+  "old_path": "docs/pr-screenshots/getting-started-dashboard.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3034
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/getting-started-dismiss-verify/apps-getting-started-nav.webp",
+  "old_path": "docs/pr-screenshots/getting-started-dismiss-verify/apps-getting-started-nav.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3243
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/getting-started-dismiss-verify/getting-started-actions.webp",
+  "old_path": "docs/pr-screenshots/getting-started-dismiss-verify/getting-started-actions.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3243
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/getting-started-dismiss-verify/getting-started-verify-dont-show.webp",
+  "old_path": "docs/pr-screenshots/getting-started-dismiss-verify/getting-started-verify-dont-show.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3243
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/getting-started-dismiss-verify/onboarding-splash-dont-show-again.webp",
+  "old_path": "docs/pr-screenshots/getting-started-dismiss-verify/onboarding-splash-dont-show-again.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3243
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/getting-started-page-dark.webp",
+  "old_path": "docs/pr-screenshots/getting-started-page-dark.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3034
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/getting-started-page.webp",
+  "old_path": "docs/pr-screenshots/getting-started-page.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3034
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/invite-captcha-tooltip.png",
+  "old_path": "docs/pr-screenshots/invite-captcha-tooltip.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/login-back-button-mobile.png",
+  "old_path": "docs/pr-screenshots/login-back-button-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/mobile-pass-bundle.webp",
+  "old_path": "docs/pr-screenshots/mobile-pass-bundle.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/mobile-pass-channel.webp",
+  "old_path": "docs/pr-screenshots/mobile-pass-channel.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/mobile-pass-channels.webp",
+  "old_path": "docs/pr-screenshots/mobile-pass-channels.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/mobile-pass-native.webp",
+  "old_path": "docs/pr-screenshots/mobile-pass-native.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/mobile-pass-plans.webp",
+  "old_path": "docs/pr-screenshots/mobile-pass-plans.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/mobile-pass-usage.webp",
+  "old_path": "docs/pr-screenshots/mobile-pass-usage.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/native-build-positioning/after-desktop.png",
+  "old_path": "docs/pr-screenshots/native-build-positioning/after-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   4073
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/native-build-positioning/after-mobile.png",
+  "old_path": "docs/pr-screenshots/native-build-positioning/after-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   4073
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/native-build-positioning/before-desktop.png",
+  "old_path": "docs/pr-screenshots/native-build-positioning/before-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   4073
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/native-build-positioning/before-mobile.png",
+  "old_path": "docs/pr-screenshots/native-build-positioning/before-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/native-build-queue-plans-after-mobile.png",
+  "old_path": "docs/pr-screenshots/native-build-queue-plans-after-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/native-build-queue-plans-after.png",
+  "old_path": "docs/pr-screenshots/native-build-queue-plans-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/native-build-queue-plans-before-mobile.webp",
+  "old_path": "docs/pr-screenshots/native-build-queue-plans-before-mobile.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/native-build-queue-plans-before.webp",
+  "old_path": "docs/pr-screenshots/native-build-queue-plans-before.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/native-device-kpi/native-tab-kpi-cards.webp",
+  "old_path": "docs/pr-screenshots/native-device-kpi/native-tab-kpi-cards.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/notifications-subtabs.webp",
+  "old_path": "docs/pr-screenshots/notifications-subtabs.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/observe-updater-version-filter.webp",
+  "old_path": "docs/pr-screenshots/observe-updater-version-filter.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ai-invite/1-setup-choice.png",
+  "old_path": "docs/pr-screenshots/onboarding-ai-invite/1-setup-choice.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ai-invite/2-invite-goal-and-plan.png",
+  "old_path": "docs/pr-screenshots/onboarding-ai-invite/2-invite-goal-and-plan.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ai-invite/3-invite-dialog.png",
+  "old_path": "docs/pr-screenshots/onboarding-ai-invite/3-invite-dialog.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ai-invite/4-invite-sent.png",
+  "old_path": "docs/pr-screenshots/onboarding-ai-invite/4-invite-sent.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ai-invite/5-new-org-setup-choice.png",
+  "old_path": "docs/pr-screenshots/onboarding-ai-invite/5-new-org-setup-choice.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ai-invite/6-add-app-choice.png",
+  "old_path": "docs/pr-screenshots/onboarding-ai-invite/6-add-app-choice.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ai-invite/7-add-app-ai.png",
+  "old_path": "docs/pr-screenshots/onboarding-ai-invite/7-add-app-ai.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ai-invite/8-bundle-upload-ai.png",
+  "old_path": "docs/pr-screenshots/onboarding-ai-invite/8-bundle-upload-ai.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ai-invite/9-create-channel-ai.png",
+  "old_path": "docs/pr-screenshots/onboarding-ai-invite/9-create-channel-ai.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-cli-steps/onboarding-cli-steps.webp",
+  "old_path": "docs/pr-screenshots/onboarding-cli-steps/onboarding-cli-steps.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-company-name/after-ai-setup.png",
+  "old_path": "docs/pr-screenshots/onboarding-company-name/after-ai-setup.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3994
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-company-name/after-manual-setup.png",
+  "old_path": "docs/pr-screenshots/onboarding-company-name/after-manual-setup.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3994
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-company-name/after-profile-desktop.png",
+  "old_path": "docs/pr-screenshots/onboarding-company-name/after-profile-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3994
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-company-name/after-profile-mobile.png",
+  "old_path": "docs/pr-screenshots/onboarding-company-name/after-profile-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3994
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-company-name/before-ai-setup.png",
+  "old_path": "docs/pr-screenshots/onboarding-company-name/before-ai-setup.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3994
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-company-name/before-manual-setup.png",
+  "old_path": "docs/pr-screenshots/onboarding-company-name/before-manual-setup.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3994
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-company-name/before-profile-desktop.png",
+  "old_path": "docs/pr-screenshots/onboarding-company-name/before-profile-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3994
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-company-name/before-profile-mobile.png",
+  "old_path": "docs/pr-screenshots/onboarding-company-name/before-profile-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3994
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-funnel-rates-desktop.webp",
+  "old_path": "docs/pr-screenshots/onboarding-funnel-rates-desktop.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2776
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-funnel-rates-mobile.webp",
+  "old_path": "docs/pr-screenshots/onboarding-funnel-rates-mobile.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2776
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-logout.png",
+  "old_path": "docs/pr-screenshots/onboarding-logout.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-names-1-register-desktop.webp",
+  "old_path": "docs/pr-screenshots/onboarding-names-1-register-desktop.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-names-1-register-mobile.webp",
+  "old_path": "docs/pr-screenshots/onboarding-names-1-register-mobile.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-names-3-about-you-desktop.webp",
+  "old_path": "docs/pr-screenshots/onboarding-names-3-about-you-desktop.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-names-3-about-you-mobile.webp",
+  "old_path": "docs/pr-screenshots/onboarding-names-3-about-you-mobile.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-names-4-about-you-filled-desktop.webp",
+  "old_path": "docs/pr-screenshots/onboarding-names-4-about-you-filled-desktop.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-names-5-goal-desktop.webp",
+  "old_path": "docs/pr-screenshots/onboarding-names-5-goal-desktop.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-names-5-goal-mobile.webp",
+  "old_path": "docs/pr-screenshots/onboarding-names-5-goal-mobile.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-resume.webp",
+  "old_path": "docs/pr-screenshots/onboarding-resume.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ui-simplify/create-app-after.png",
+  "old_path": "docs/pr-screenshots/onboarding-ui-simplify/create-app-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ui-simplify/create-app-before.png",
+  "old_path": "docs/pr-screenshots/onboarding-ui-simplify/create-app-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ui-simplify/organization-after.png",
+  "old_path": "docs/pr-screenshots/onboarding-ui-simplify/organization-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-ui-simplify/organization-before.png",
+  "old_path": "docs/pr-screenshots/onboarding-ui-simplify/organization-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-v3/control-desktop.png",
+  "old_path": "docs/pr-screenshots/onboarding-v3/control-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3359
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-v3/treatment-dark.png",
+  "old_path": "docs/pr-screenshots/onboarding-v3/treatment-dark.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3359
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-v3/treatment-desktop.png",
+  "old_path": "docs/pr-screenshots/onboarding-v3/treatment-desktop.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3359
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-v3/treatment-mobile.png",
+  "old_path": "docs/pr-screenshots/onboarding-v3/treatment-mobile.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3359
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/onboarding-v3/visual-summary.md",
+  "old_path": "docs/pr-screenshots/onboarding-v3/visual-summary.md",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/org-billing-plans.webp",
+  "old_path": "docs/pr-screenshots/org-billing-plans.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3019
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/org-custom-domain.webp",
+  "old_path": "docs/pr-screenshots/org-custom-domain.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3600
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/org-general.webp",
+  "old_path": "docs/pr-screenshots/org-general.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3019
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/org-initial-plan-selector.png",
+  "old_path": "docs/pr-screenshots/org-initial-plan-selector.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/org-selector-app-icons.webp",
+  "old_path": "docs/pr-screenshots/org-selector-app-icons.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/org-settings-tab-groups/plan-credits.webp",
+  "old_path": "docs/pr-screenshots/org-settings-tab-groups/plan-credits.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/org-settings-tab-groups/plan-plans.webp",
+  "old_path": "docs/pr-screenshots/org-settings-tab-groups/plan-plans.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/org-settings-tab-groups/team-groups.webp",
+  "old_path": "docs/pr-screenshots/org-settings-tab-groups/team-groups.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/org-settings-tab-groups/team-members.webp",
+  "old_path": "docs/pr-screenshots/org-settings-tab-groups/team-members.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/org-settings-tab-groups/team-security.webp",
+  "old_path": "docs/pr-screenshots/org-settings-tab-groups/team-security.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/org-team-members.webp",
+  "old_path": "docs/pr-screenshots/org-team-members.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3019
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/payment-success-mobile.webp",
+  "old_path": "docs/pr-screenshots/payment-success-mobile.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pending-invite-choice.png",
+  "old_path": "docs/pr-screenshots/pending-invite-choice.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/plan-credits-cta-spacing.webp",
+  "old_path": "docs/pr-screenshots/plan-credits-cta-spacing.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/plans/plans-need-more-hover.webp",
+  "old_path": "docs/pr-screenshots/plans/plans-need-more-hover.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/plans/plans-need-more-pill.webp",
+  "old_path": "docs/pr-screenshots/plans/plans-need-more-pill.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/plans/plans-org-warn-after-cards.webp",
+  "old_path": "docs/pr-screenshots/plans/plans-org-warn-after-cards.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-billing-tabs.webp",
+  "old_path": "docs/pr-screenshots/popups-after-billing-tabs.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-bundles-filter-dark.webp",
+  "old_path": "docs/pr-screenshots/popups-after-bundles-filter-dark.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-bundles-filter.webp",
+  "old_path": "docs/pr-screenshots/popups-after-bundles-filter.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-date-picker-dark.webp",
+  "old_path": "docs/pr-screenshots/popups-after-date-picker-dark.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-date-picker.webp",
+  "old_path": "docs/pr-screenshots/popups-after-date-picker.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-dialog-invite.webp",
+  "old_path": "docs/pr-screenshots/popups-after-dialog-invite.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-dialog.webp",
+  "old_path": "docs/pr-screenshots/popups-after-dialog.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-explore-dialog.webp",
+  "old_path": "docs/pr-screenshots/popups-after-explore-dialog.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-lang-selector-dark.webp",
+  "old_path": "docs/pr-screenshots/popups-after-lang-selector-dark.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-lang-selector.webp",
+  "old_path": "docs/pr-screenshots/popups-after-lang-selector.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-logs-filter.webp",
+  "old_path": "docs/pr-screenshots/popups-after-logs-filter.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-org-switcher-collapsed.webp",
+  "old_path": "docs/pr-screenshots/popups-after-org-switcher-collapsed.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-after-org-switcher-search.webp",
+  "old_path": "docs/pr-screenshots/popups-after-org-switcher-search.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-before-bundles-filter.webp",
+  "old_path": "docs/pr-screenshots/popups-before-bundles-filter.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-before-date-picker.webp",
+  "old_path": "docs/pr-screenshots/popups-before-date-picker.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-before-dialog-invite.webp",
+  "old_path": "docs/pr-screenshots/popups-before-dialog-invite.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-before-dialog.webp",
+  "old_path": "docs/pr-screenshots/popups-before-dialog.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-before-lang-selector.webp",
+  "old_path": "docs/pr-screenshots/popups-before-lang-selector.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-before-logs-filter.webp",
+  "old_path": "docs/pr-screenshots/popups-before-logs-filter.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/popups-before-org-switcher-collapsed.webp",
+  "old_path": "docs/pr-screenshots/popups-before-org-switcher-collapsed.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pr-3212-admin-delivery-latency-after.webp",
+  "old_path": "docs/pr-screenshots/pr-3212-admin-delivery-latency-after.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pr-3280/organization-security-password-policy.png",
+  "old_path": "docs/pr-screenshots/pr-3280/organization-security-password-policy.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pr-credits-only/plans-credits-only.png",
+  "old_path": "docs/pr-screenshots/pr-credits-only/plans-credits-only.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pr-credits-only/top-bar-credits-only.png",
+  "old_path": "docs/pr-screenshots/pr-credits-only/top-bar-credits-only.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pr-credits-only/usage-credits-only.png",
+  "old_path": "docs/pr-screenshots/pr-credits-only/usage-credits-only.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pr-role-capabilities/api-keys-admin-capabilities.webp",
+  "old_path": "docs/pr-screenshots/pr-role-capabilities/api-keys-admin-capabilities.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pr-role-capabilities/api-keys-member-capabilities.webp",
+  "old_path": "docs/pr-screenshots/pr-role-capabilities/api-keys-member-capabilities.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pr-role-card-dark-mode/api-keys-create-dark.webp",
+  "old_path": "docs/pr-screenshots/pr-role-card-dark-mode/api-keys-create-dark.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/pr-role-card-dark-mode/api-keys-role-cards-dark.webp",
+  "old_path": "docs/pr-screenshots/pr-role-card-dark-mode/api-keys-role-cards-dark.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/scan-page-mobile-redesign.png",
+  "old_path": "docs/pr-screenshots/scan-page-mobile-redesign.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/scan-page-more-options.png",
+  "old_path": "docs/pr-screenshots/scan-page-more-options.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/settings-navigation/README.md",
+  "old_path": "docs/pr-screenshots/settings-navigation/README.md",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/settings-navigation/account-after.png",
+  "old_path": "docs/pr-screenshots/settings-navigation/account-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/settings-navigation/account-before.png",
+  "old_path": "docs/pr-screenshots/settings-navigation/account-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/settings-navigation/account-mobile-after.png",
+  "old_path": "docs/pr-screenshots/settings-navigation/account-mobile-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/settings-navigation/account-mobile-before.png",
+  "old_path": "docs/pr-screenshots/settings-navigation/account-mobile-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/settings-navigation/organization-after.png",
+  "old_path": "docs/pr-screenshots/settings-navigation/organization-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/settings-navigation/organization-before.png",
+  "old_path": "docs/pr-screenshots/settings-navigation/organization-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/settings-navigation/organization-mobile-after.png",
+  "old_path": "docs/pr-screenshots/settings-navigation/organization-mobile-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/settings-navigation/organization-mobile-before.png",
+  "old_path": "docs/pr-screenshots/settings-navigation/organization-mobile-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/sidebar-gutter-collapsed.webp",
+  "old_path": "docs/pr-screenshots/sidebar-gutter-collapsed.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/sidebar-gutter-expanded.webp",
+  "old_path": "docs/pr-screenshots/sidebar-gutter-expanded.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/sidebar-gutter-transition.webp",
+  "old_path": "docs/pr-screenshots/sidebar-gutter-transition.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/sidebar-organization/README.md",
+  "old_path": "docs/pr-screenshots/sidebar-organization/README.md",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/sidebar-organization/desktop-after.png",
+  "old_path": "docs/pr-screenshots/sidebar-organization/desktop-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/sidebar-organization/desktop-before.png",
+  "old_path": "docs/pr-screenshots/sidebar-organization/desktop-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/sidebar-organization/rail-after.png",
+  "old_path": "docs/pr-screenshots/sidebar-organization/rail-after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/sidebar-organization/rail-before.png",
+  "old_path": "docs/pr-screenshots/sidebar-organization/rail-before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/sidebar-refer-and-earn.webp",
+  "old_path": "docs/pr-screenshots/sidebar-refer-and-earn.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4225/trial-plan-picker/after-change-plan.png",
+  "old_path": "docs/pr-screenshots/trial-plan-picker/after-change-plan.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3812,
+   3814,
+   3815,
+   3817,
+   3819
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/trial-plan-picker/after.png",
+  "old_path": "docs/pr-screenshots/trial-plan-picker/after.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3812,
+   3814,
+   3815,
+   3817,
+   3819
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/trial-plan-picker/before.png",
+  "old_path": "docs/pr-screenshots/trial-plan-picker/before.png",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   3812,
+   3814,
+   3815,
+   3817,
+   3819
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/update-delivery-latency-observe.webp",
+  "old_path": "docs/pr-screenshots/update-delivery-latency-observe.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2702
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/update-delivery-latency.webp",
+  "old_path": "docs/pr-screenshots/update-delivery-latency.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": [
+   2702
+  ]
+ },
+ {
+  "new_path": "capgo.app/4225/usage-controls-button-height.webp",
+  "old_path": "docs/pr-screenshots/usage-controls-button-height.webp",
+  "pr": 4225,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4225",
+  "source": "main",
+  "source_commit": "8d5691d6d1d31e0be1dd2dd651d1f7bb402dfd45",
+  "embedded_in_prs": []
+ },
+ {
+  "new_path": "capgo.app/4236/after-mobile.png",
+  "old_path": "docs/pr-screenshots/4236/after-mobile.png",
+  "pr": 4236,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4236",
+  "source": "main",
+  "source_commit": "bb789e478006a2039c3075dac5df5df69ec3cbe0",
+  "embedded_in_prs": [
+   4236
+  ]
+ },
+ {
+  "new_path": "capgo.app/4236/after.png",
+  "old_path": "docs/pr-screenshots/4236/after.png",
+  "pr": 4236,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4236",
+  "source": "main",
+  "source_commit": "bb789e478006a2039c3075dac5df5df69ec3cbe0",
+  "embedded_in_prs": [
+   4236
+  ]
+ },
+ {
+  "new_path": "capgo.app/4236/before-mobile.png",
+  "old_path": "docs/pr-screenshots/4236/before-mobile.png",
+  "pr": 4236,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4236",
+  "source": "main",
+  "source_commit": "bb789e478006a2039c3075dac5df5df69ec3cbe0",
+  "embedded_in_prs": [
+   4236
+  ]
+ },
+ {
+  "new_path": "capgo.app/4236/before.png",
+  "old_path": "docs/pr-screenshots/4236/before.png",
+  "pr": 4236,
+  "pr_url": "https://github.com/Cap-go/capgo.app/pull/4236",
+  "source": "main",
+  "source_commit": "bb789e478006a2039c3075dac5df5df69ec3cbe0",
+  "embedded_in_prs": [
+   4236
+  ]
+ }
+]
